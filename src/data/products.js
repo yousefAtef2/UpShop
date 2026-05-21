@@ -47,28 +47,28 @@ export const products = [
     reviews: 167,
     brand: "YSL"
   },
-  {
-    id: 5,
-    name: "Gucci Bloom",
-    category: "perfumes",
-    price: 290,
-    image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400",
-    description: "Pure floral scent with jasmine and tuberose",
-    rating: 4.5,
-    reviews: 203,
-    brand: "Gucci"
-  },
-  {
-    id: 6,
-    name: "Versace Eros",
-    category: "perfumes",
-    price: 240,
-    image: "https://images.unsplash.com/photo-1523293188086-b15e4afbb4d0?w=400",
-    description: "Bold men's fragrance with mint and apple",
-    rating: 4.4,
-    reviews: 312,
-    brand: "Versace"
-  },
+  // {
+  //   id: 5,
+  //   name: "Gucci Bloom",
+  //   category: "perfumes",
+  //   price: 290,
+  //   image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400",
+  //   description: "Pure floral scent with jasmine and tuberose",
+  //   rating: 4.5,
+  //   reviews: 203,
+  //   brand: "Gucci"
+  // },
+  // {
+  //   id: 6,
+  //   name: "Versace Eros",
+  //   category: "perfumes",
+  //   price: 240,
+  //   image: "https://images.unsplash.com/photo-1523293188086-b15e4afbb4d0?w=400",
+  //   description: "Bold men's fragrance with mint and apple",
+  //   rating: 4.4,
+  //   reviews: 312,
+  //   brand: "Versace"
+  // },
   {
     id: 7,
     name: "Jo Malone London",
@@ -103,17 +103,17 @@ export const products = [
     reviews: 198,
     brand: "Armani"
   },
-  {
-    id: 10,
-    name: "Marc Jacobs Daisy",
-    category: "perfumes",
-    price: 160,
-    image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400",
-    description: "Fresh and feminine with strawberry and violet",
-    rating: 4.3,
-    reviews: 267,
-    brand: "Marc Jacobs"
-  },
+  // {
+  //   id: 10,
+  //   name: "Marc Jacobs Daisy",
+  //   category: "perfumes",
+  //   price: 160,
+  //   image: "https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400",
+  //   description: "Fresh and feminine with strawberry and violet",
+  //   rating: 4.3,
+  //   reviews: 267,
+  //   brand: "Marc Jacobs"
+  // },
   {
     id: 11,
     name: "Paco Rabanne 1 Million",
@@ -195,17 +195,17 @@ export const products = [
     reviews: 334,
     brand: "Apple"
   },
-  {
-    id: 18,
-    name: "AirPods Pro 2",
-    category: "electronics",
-    price: 249,
-    image: "https://images.unsplash.com/photo-1603351154351-5cfb3d04ef32?w=400",
-    description: "Active noise cancellation with transparency mode",
-    rating: 4.6,
-    reviews: 1567,
-    brand: "Apple"
-  },
+  // {
+  //   id: 18,
+  //   name: "AirPods Pro 2",
+  //   category: "electronics",
+  //   price: 249,
+  //   image: "https://images.unsplash.com/photo-1603351154351-5cfb3d04ef32?w=400",
+  //   description: "Active noise cancellation with transparency mode",
+  //   rating: 4.6,
+  //   reviews: 1567,
+  //   brand: "Apple"
+  // },
   {
     id: 19,
     name: "Samsung Galaxy Watch 6",
