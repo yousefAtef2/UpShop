@@ -7,7 +7,7 @@ import { Container, Row, Col } from 'react-bootstrap';
 export default function HomePage({ searchTerm }) {
   const [activeCategory, setActiveCategory] = useState('all');
   const [scrollY, setScrollY] = useState(0);
-
+  console.log(scrollY);
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
     window.addEventListener('scroll', handleScroll);
